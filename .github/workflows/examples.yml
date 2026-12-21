@@ -1,0 +1,27 @@
+name: Examples check
+
+on:
+  pull_request:
+    paths:
+      - 'examples/**'
+      - '.github/scripts/check_examples.sh'
+      - '.github/workflows/examples.yml'
+  push:
+    branches:
+      - main
+    paths:
+      - 'examples/**'
+      - '.github/scripts/check_examples.sh'
+      - '.github/workflows/examples.yml'
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Check manifest and compile examples against the SDK
+        run: bash .github/scripts/check_examples.sh

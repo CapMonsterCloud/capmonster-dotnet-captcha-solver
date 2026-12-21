@@ -3,6 +3,11 @@ on:
   push:
     branches:
       - main # Default release branch, may also be named 'master' or 'develop'
+    paths-ignore:
+      - 'examples/**'
+      - '.github/workflows/examples.yml'
+      - '.github/workflows/docs-rebuild.yml'
+      - '.github/scripts/**'
 jobs:
   publish:
     name: build, pack & publish

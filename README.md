@@ -153,6 +153,8 @@ decimal balance = await cmCloudClient.GetBalanceAsync(CancellationToken.None);
 Console.WriteLine($"Balance: {balance}");
 ```
 
+Standalone console examples are in the [`examples/`](examples/) folder; the manifest [`examples/index.json`](examples/index.json) maps each docs article to its example file.
+
 ---
 
 ## 🔧 Client Configuration
