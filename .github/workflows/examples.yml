@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - 'examples/**'
+      - 'CapMonsterCloud.Client/**'
       - '.github/scripts/check_examples.sh'
       - '.github/workflows/examples.yml'
   push:
@@ -11,6 +12,7 @@ on:
       - main
     paths:
       - 'examples/**'
+      - 'CapMonsterCloud.Client/**'
       - '.github/scripts/check_examples.sh'
       - '.github/workflows/examples.yml'
 
