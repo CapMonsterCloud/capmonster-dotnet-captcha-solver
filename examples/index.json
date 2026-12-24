@@ -9,6 +9,7 @@
   "compleximage/audio/bills_audio": "examples/RecognitionBillsAudio.cs",
   "compleximage/coordinate/shein": "examples/RecognitionShein.cs",
   "compleximage/grid/bls": "examples/RecognitionBls.cs",
+  "compleximage/grid/poizon_3x2": "examples/RecognitionPoizon3x2.cs",
   "compleximage/rotation/baidu": "examples/RecognitionBaidu.cs",
   "compleximage/rotation/betpunch_3x3_rotate": "examples/RecognitionBetpunch3x3Rotate.cs",
   "compleximage/rotation/oocl_rotate_double_new": "examples/RecognitionOoclRotateDoubleNew.cs",
