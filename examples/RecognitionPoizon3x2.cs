@@ -44,7 +44,8 @@ class Program
 
         var result = await cmCloudClient.SolveAsync(poizonRequest);
 
-        // The solution contains "answer": the number (1-6) of the matching cell
+        // The solution contains "answer": an array with the number (1-6) of the matching cell,
+        // available as result.Solution.Answer.NumericAnswer[0]
         Console.WriteLine("Solution:");
         Console.WriteLine(
             JsonConvert.SerializeObject(
