@@ -16,8 +16,8 @@
     <PackageIcon>logo.png</PackageIcon>
     <RepositoryUrl>https://github.com/CapMonsterCloud/capmonster-dotnet-captcha-solver</RepositoryUrl>
     <PackageProjectUrl>https://github.com/CapMonsterCloud/capmonster-dotnet-captcha-solver</PackageProjectUrl>
-    <Version>4.1.1</Version>
-    <PackageReleaseNotes>Package description and keywords now list the full range of supported captcha types.</PackageReleaseNotes>
+    <Version>4.1.2</Version>
+    <PackageReleaseNotes>Added optional ChlOptScript parameter to TurnstileRequest.</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>

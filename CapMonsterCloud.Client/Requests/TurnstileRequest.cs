@@ -103,5 +103,13 @@ namespace Zennolab.CapMonsterCloud.Requests
         /// </summary>
         [JsonProperty("action", NullValueHandling = NullValueHandling.Ignore)]
         public string Action { get; set; }
+
+        /// <summary>
+        /// A base64 string containing the &lt;script&gt; tag with its content from the Cloudflare Challenge page,
+        /// the script that sets the window._cf_chl_opt object.
+        /// Used only with cloudflareTaskType "token". If omitted, the task is solved using pageAction, data and pageData.
+        /// </summary>
+        [JsonProperty("chlOptScript", NullValueHandling = NullValueHandling.Ignore)]
+        public string ChlOptScript { get; set; }
     }
 }

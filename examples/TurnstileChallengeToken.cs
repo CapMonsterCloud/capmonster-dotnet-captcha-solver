@@ -25,7 +25,9 @@ class Program
             PageAction = "managed",
             CloudflareTaskType = "token",
             PageData = "your-page-data",
-            UserAgent = "userAgentPlaceholder"
+            UserAgent = "userAgentPlaceholder",
+            // Optional: base64 of the <script> tag that sets window._cf_chl_opt
+            ChlOptScript = "your-chl-opt-script-base64"
         };
 
         // Example with your own proxy
@@ -40,6 +42,8 @@ class Program
             CloudflareTaskType = "token",
             PageData = "your-page-data",
             UserAgent = "userAgentPlaceholder",
+            // Optional: base64 of the <script> tag that sets window._cf_chl_opt
+            ChlOptScript = "your-chl-opt-script-base64",
 
             Proxy = new ProxyContainer(
                 "123.45.67.89",

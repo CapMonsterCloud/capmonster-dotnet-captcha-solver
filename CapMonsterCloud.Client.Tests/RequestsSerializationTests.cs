@@ -340,6 +340,49 @@ namespace Zennolab.CapMonsterCloud.Client
         }
 
         [Test]
+        public void TurnstileRequest__ShouldSerialize_WithChlOptScript([Values] ProxyType proxyType)
+        {
+            // Arrange
+            var target = new TurnstileRequest
+            {
+                WebsiteUrl = "https://example.com/",
+                WebsiteKey = "your-website-key",
+                CloudflareTaskType = "token",
+                PageAction = "managed",
+                Data = "some cData",
+                PageData = "some chlPageData",
+                UserAgent = "PostmanRuntime/7.29.0",
+                ChlOptScript = "PHNjcmlwdD53aW5kb3cuX2NmX2NobF9vcHQ8L3NjcmlwdD4=",
+                Proxy = new ProxyContainer("proxy.com", 6045, proxyType, "login", "p@ssword")
+            };
+
+            // Act
+            var actual = JsonConvert.SerializeObject(target);
+
+            // Assert
+            actual.Should().Be(JsonConvert.SerializeObject(
+                new
+                {
+                    type = "TurnstileTask",
+                    websiteURL = target.WebsiteUrl,
+                    websiteKey = target.WebsiteKey,
+                    cloudflareTaskType = target.CloudflareTaskType,
+                    pageAction = target.PageAction,
+                    data = target.Data,
+                    pageData = target.PageData,
+                    htmlPageBase64 = default(string),
+                    userAgent = target.UserAgent,
+                    apiJsUrl = default(string),
+                    chlOptScript = target.ChlOptScript,
+                    proxyAddress = target.ProxyAddress,
+                    proxyPort = target.ProxyPort,
+                    proxyType = proxyType.ToString().ToLower(),
+                    proxyLogin = target.ProxyLogin,
+                    proxyPassword = target.ProxyPassword
+                }));
+        }
+
+        [Test]
         public void ProsopoTaskRequest__ShouldSerialize([Values] ProxyType proxyType)
         {
             // Arrange
