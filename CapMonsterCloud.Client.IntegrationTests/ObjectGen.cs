@@ -250,6 +250,7 @@ namespace CapMonsterCloud.Client.IntegrationTests
                     UserAgent = Gen.UserAgent(),
                     ApiJsUrl = Gen.RandomUri().ToString(),
                     Action = Gen.RandomString(),
+                    ChlOptScript = Gen.RandomString(),
                     NoCache = Gen.RandomBool(),
                     Proxy = new ProxyContainer(Gen.RandomString(), Gen.RandomInt(1, 65535), Gen.RandomEnum<ProxyType>(), Gen.RandomString(), Gen.RandomString())
                 };
